@@ -1,0 +1,6 @@
+{
+  "name": "APKIFY",
+  "description": "Convert HTML, PHP, JavaScript, CSS projects and https:// websites into signed APK and AAB packages with a built-in code editor, PHP runtime preview, and package inspector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
